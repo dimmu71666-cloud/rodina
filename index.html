@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rodina Koudelkových</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;900&family=Inter:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -26,9 +26,9 @@
     body {
       background-color: var(--black);
       color: var(--light);
-      font-family: 'Crimson Text', serif;
+      font-family: 'Inter', sans-serif;
       font-size: 18px;
-      line-height: 1.7;
+      line-height: 1.7; overflow-x: hidden;
     }
 
     @keyframes fadeIn {
@@ -45,7 +45,7 @@
       position: relative;
       background: var(--dark);
       border-bottom: 1px solid var(--border);
-      padding: 4rem 2rem;
+      padding: 3rem 2rem 2.5rem;
       text-align: center;
       overflow: hidden;
     }
@@ -59,12 +59,12 @@
     h1 span { 
       color: var(--red-glow); 
       animation: red-glow 3s infinite ease-in-out;
-      font-family: 'Cinzel', serif;
+      font-family: 'Playfair Display', serif;
     }
 
     /* --- NAVIGACE --- */
     nav {
-      background: var(--surface);
+      background: linear-gradient(160deg, var(--surface2), var(--surface));
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: center;
@@ -76,7 +76,7 @@
     }
 
     nav a {
-      font-family: 'Cinzel', serif;
+      font-family: 'Playfair Display', serif;
       font-size: 1.1rem; /* Zvětšeno */
       font-weight: 900;  /* Výraznější tloušťka */
       letter-spacing: 0.2em; /* Luxusní rozestupy */
@@ -105,17 +105,17 @@
 
     nav a:hover .drone-icon { transform: rotate(-15deg) scale(1.2); }
 
-    main { max-width: 920px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+    main { max-width: 920px; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 
     /* --- ČLENOVÉ --- */
     .members-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr));
       gap: 1.5rem;
     }
     .member-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: linear-gradient(160deg, var(--surface2), var(--surface));
+      border: 1px solid rgba(192, 57, 43, 0.35); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
       border-radius: 12px;
       padding: 2rem 1.5rem;
       text-align: center;
@@ -131,7 +131,7 @@
       width: 75px; height: 75px;
       border-radius: 50%;
       margin: 0 auto 1.2rem;
-      border: 3px solid var(--border);
+      border: 3px solid var(--red); box-shadow: 0 0 0 4px rgba(192, 57, 43, 0.15), 0 8px 20px rgba(0, 0, 0, 0.5);
       background-size: cover;
       background-position: center;
     }
@@ -147,13 +147,13 @@
       gap: 1rem;
     }
     .gallery-item {
-      aspect-ratio: 1;
+      background: var(--surface);
       border-radius: 8px;
       overflow: hidden;
       position: relative;
-      border: 1px solid var(--border);
+      border: 1px solid rgba(192, 57, 43, 0.35); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
-    .gallery-item img {
+    .gallery-item img { display: block; aspect-ratio: 1;
       width: 100%; height: 100%;
       object-fit: cover;
       transition: 0.5s ease;
@@ -167,7 +167,7 @@
       border: none;
       border-radius: 5px;
       cursor: pointer;
-      font-family: 'Cinzel';
+      font-family: 'Playfair Display';
       transition: 0.3s;
       text-decoration: none;
       display: inline-block;
@@ -189,7 +189,7 @@
       15% { opacity: 1; }
       100% { top: 400%; opacity: 0; }
     }
-  </style>
+      .gallery-caption { display: block; text-align: center; padding: 0.9rem 0.5rem; font-family: 'Playfair Display', serif; letter-spacing: 2px; text-transform: uppercase; color: var(--silver); }     .video-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; }     .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5); }     @media (max-width: 700px) { .gallery-grid { grid-template-columns: 1fr; } nav a { padding: 0.9rem 1rem; font-size: 0.95rem; } h1 { font-size: 1.9rem; } main { padding: 2rem 1rem 2.5rem; } }   </style>
 </head>
 <body>
 
@@ -214,7 +214,7 @@
     </a>
 
     <!-- DRONOVÉ ZÁBĚRY -->
-    <a href="https://www.youtube.com/watch?v=3AaR3_b1jaY&t=1s" target="_blank" style="color: var(--red-glow);">
+    <a href="#dronove-zabery" style="color: var(--red-glow);">
       <img src="https://cdn-icons-png.flaticon.com/512/3222/3222792.png" alt="Dron" class="drone-icon">
       Dronové záběry
     </a>
@@ -228,61 +228,61 @@
 
   <main>
     <section id="clenove" style="animation-delay: 0.1s;">
-      <h2 style="font-family: 'Cinzel'; margin-bottom: 2rem; text-align: center;">Naše Rodina</h2>
+      <h2 style="font-family: 'Playfair Display'; margin-bottom: 2rem; text-align: center;">Naše Rodina</h2>
       <div class="members-grid">
         <div class="member-card">
           <div class="avatar a"></div>
-          <div style="font-family:'Cinzel'; font-weight: bold;">Martin</div>
+          <div style="font-family:'Playfair Display'; font-weight: bold;">Martin</div>
           <div style="color: var(--dim);">Táta</div>
         </div>
         <div class="member-card">
           <div class="avatar b"></div>
-          <div style="font-family:'Cinzel'; font-weight: bold;">Alča</div>
+          <div style="font-family:'Playfair Display'; font-weight: bold;">Alča</div>
           <div style="color: var(--dim);">Máma</div>
         </div>
         <div class="member-card">
           <div class="avatar c"></div>
-          <div style="font-family:'Cinzel'; font-weight: bold;">Marťa</div>
+          <div style="font-family:'Playfair Display'; font-weight: bold;">Marťa</div>
           <div style="color: var(--dim);">Syn</div>
         </div>
         <div class="member-card">
           <div class="avatar d"></div>
-          <div style="font-family:'Cinzel'; font-weight: bold;">Kika</div>
+          <div style="font-family:'Playfair Display'; font-weight: bold;">Kika</div>
           <div style="color: var(--dim);">Dcera</div>
         </div>
       </div>
     </section>
 
-    <div style="text-align: center; color: var(--red); margin: 4rem 0; opacity: 0.4;">✦ ✦ ✦</div>
+    <div style="text-align: center; color: var(--red); margin: 2rem 0; opacity: 0.4;">✦ ✦ ✦</div>
 
     <section id="fotky" style="animation-delay: 0.3s;">
-      <h2 style="font-family: 'Cinzel'; margin-bottom: 2rem; text-align: center;">Z našich cest</h2>
+      <h2 style="font-family: 'Playfair Display'; margin-bottom: 2rem; text-align: center;">Z našich cest</h2>
       <div class="gallery-grid">
         <div class="gallery-item">
           <a href="https://www.rajce.idnes.cz/dimmu71/album/mamka" target="_blank">
-            <img src="https://img45.rajce.idnes.cz/d4502/15/15474/15474322_27521027bc75cccd4ad4af9bec20427a/images/13.jpg?ver=0" alt="Mamka">
+            <img src="https://img45.rajce.idnes.cz/d4502/15/15474/15474322_27521027bc75cccd4ad4af9bec20427a/images/13.jpg?ver=0" alt="Mamka"><span class="gallery-caption">Mamka</span>
           </a>
         </div>
         <div class="gallery-item">
           <a href="https://www.rajce.idnes.cz/dimmu71/album/svatba" target="_blank">
-            <img src="https://img45.rajce.idnes.cz/d4503/19/19952/19952818_f93484e35ff360a5fbafc6318a103a2d/images/IMG-20240527-WA0017.jpg?ver=0" alt="Svatba">
+            <img src="https://img45.rajce.idnes.cz/d4503/19/19952/19952818_f93484e35ff360a5fbafc6318a103a2d/images/IMG-20240527-WA0017.jpg?ver=0" alt="Svatba"><span class="gallery-caption">Svatba</span>
           </a>
         </div>
         <div class="gallery-item">
           <a href="https://www.rajce.idnes.cz/dimmu71/album/spanelsko" target="_blank">
-            <img src="https://img44.rajce.idnes.cz/d4403/19/19952/19952830_8a2da62be2c54f11fa1964a2bd3fb14c/images/KIF_1579.jpg?ver=0" alt="Španělsko">
+            <img src="https://img44.rajce.idnes.cz/d4403/19/19952/19952830_8a2da62be2c54f11fa1964a2bd3fb14c/images/KIF_1579.jpg?ver=0" alt="Španělsko"><span class="gallery-caption">Španělsko</span>
           </a>
         </div>
       </div>
       
-      <div style="text-align: center; margin-top: 3rem; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+      <div style="text-align: center; margin-top: 2rem; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
         <a href="https://dimmu71.rajce.idnes.cz/" target="_blank" class="btn">Galerie na Rajčeti</a>
         <a href="https://eu.zonerama.com/dimmu71/1350126?count=23" target="_blank" class="btn" style="background: transparent; border: 2px solid var(--red);">Galerie Zonerama</a>
       </div>
     </section>
-  </main>
+      <section id="dronove-zabery" style="animation-delay: 0.45s; margin-top: 3rem;">       <h2 style="font-family: 'Playfair Display'; margin-bottom: 2rem; text-align: center;">Dronové záběry</h2>       <div class="video-wrap">         <iframe src="https://www.youtube-nocookie.com/embed/3AaR3_b1jaY" title="Dronové záběry" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>       </div>     </section>   </main>
 
-  <footer>
+  <footer style="text-align: center; padding: 1.5rem 1rem 2.5rem; color: var(--dim); font-size: 0.95rem;">
     &copy; 2026 Rodina Koudelkových. Vytvořeno s vášní.
   </footer>
 
